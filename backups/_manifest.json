@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-13T10:59:45.465Z",
+  "generated_at": "2026-11-19T11:41:13.675Z",
   "source": "https://jxjkphmxykeucpxmncla.supabase.co",
   "schema": "midweek",
   "tables": {
@@ -8,6 +8,6 @@
     "member_pools": 73,
     "assignments": 613,
     "meetings": 18,
-    "meeting_parts": 208
+    "meeting_parts": 206
   }
 }
