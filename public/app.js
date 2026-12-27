@@ -101,9 +101,13 @@ function baseYear() {
 // the next 7-day week after the latest existing week; falls back to the
 // current week when nothing parseable exists yet.
 function nextWeekLabel() {
-  const yr = baseYear();
+  const mdm = meetingDateMap();
   let maxEnd = null;
-  for (const mt of state.meetings) { const e = parseLabelEnd(mt.week_label, yr); if (e && (!maxEnd || e > maxEnd)) maxEnd = e; }
+  for (const mt of state.meetings) {
+    const st = mdm.get(mt.id); if (!st) continue;
+    const e = new Date(st); e.setDate(e.getDate() + 6);   // week end = start + 6
+    if (!maxEnd || e > maxEnd) maxEnd = e;
+  }
   let start;
   if (maxEnd) { start = new Date(maxEnd); start.setDate(start.getDate() + 1); }
   else { start = new Date(); start.setDate(start.getDate() - ((start.getDay() + 6) % 7)); } // this week's Monday
@@ -154,9 +158,59 @@ function nextMeetingDate(dts) {
 }
 
 // ---- link a weekly program to the Assign Bahin grid by date ----
+// Week labels ("SEPTIYEMBRE 7-13") carry no year, so a single baseYear() applied
+// to every label makes Sep–Dec weeks wrap into the next year once Jan assignments
+// exist — the grid then showed duplicate columns out of order. Instead we give
+// each week its own year: match the week's Thursday (month+day) to the real
+// assignment dates, which carry true years; weeks with no assignments yet fall
+// back to whichever year lands them nearest the dated weeks. Returns a Map of
+// meeting id -> corrected week-start (Monday) Date. Cache resets on loadAll().
+let _mdCache = null;
+function meetingDateMap() {
+  if (_mdCache) return _mdCache;
+  const thu = (sm, sd, y) => { const d = new Date(y, sm, sd); d.setDate(d.getDate() + 3); return d; }; // Thursday = Monday + 3
+  const parsed = [];
+  for (const mt of state.meetings) {
+    const st = parseLabelStart(mt.week_label, 2000);
+    if (st) parsed.push({ id: mt.id, sm: st.getMonth(), sd: st.getDate() });
+  }
+  // real assignment Thursdays: (month-day) -> set of years actually used
+  const yByMD = new Map();
+  for (const a of state.assigns) {
+    if (!a.meeting_date) continue;
+    const d = new Date(a.meeting_date + 'T00:00:00');
+    const k = `${d.getMonth()}-${d.getDate()}`;
+    (yByMD.get(k) || yByMD.set(k, new Set()).get(k)).add(d.getFullYear());
+  }
+  const dated = new Map(), anchors = [];
+  // pass 1: weeks whose Thursday matches exactly one real assignment year
+  for (const p of parsed) {
+    const t0 = thu(p.sm, p.sd, 2000);
+    const yrs = yByMD.get(`${t0.getMonth()}-${t0.getDate()}`);
+    if (yrs && yrs.size === 1) { const d = thu(p.sm, p.sd, [...yrs][0]); dated.set(p.id, d); anchors.push(d); }
+  }
+  // pass 2: empty or ambiguous weeks -> the year that lands nearest the dated ones
+  const yrs = anchors.length ? anchors.map(d => d.getFullYear()) : [baseYear()];
+  const loY = Math.min(...yrs) - 1, hiY = Math.max(...yrs) + 1;
+  for (const p of parsed) {
+    if (dated.has(p.id)) continue;
+    let best = null;
+    for (let y = loY; y <= hiY; y++) {
+      const d = thu(p.sm, p.sd, y);
+      const dist = anchors.length ? Math.min(...anchors.map(a => Math.abs(a - d))) : 0;
+      if (!best || dist < best.dist) best = { d, dist };
+    }
+    dated.set(p.id, best.d);
+  }
+  // store the week-start (Monday) = Thursday - 3, so the year is always consistent
+  const map = new Map();
+  for (const [id, th] of dated) { const s = new Date(th); s.setDate(s.getDate() - 3); map.set(id, s); }
+  _mdCache = map;
+  return map;
+}
 // the meeting's Thursday = (week start, a Monday) + 3 days.
 function meetingThursday(mt) {
-  const st = parseLabelStart(mt.week_label, baseYear());
+  const st = meetingDateMap().get(mt.id);
   if (!st) return null;
   const d = new Date(st); d.setDate(d.getDate() + 3);
   return isoDate(d);
@@ -231,6 +285,7 @@ async function loadAll() {
   for (const r of [m, c, a, mt, pt, mp]) if (r.error) throw r.error;
   state.members = m.data; state.codes = c.data; state.assigns = a.data;
   state.meetings = mt.data; state.parts = pt.data;
+  _mdCache = null;
   const ids = new Set(state.members.map(x => x.id));
   state.pools = mp.data.filter(p => ids.has(p.member_id));
   applyCongTitle();
@@ -264,13 +319,12 @@ function viewEskedyul() {
     el('div', { class: 'spacer' }),
     el('button', { class: 'btn primary', onclick: () => newMeeting() }, '+ New week'),
   ]));
-  const yr = baseYear();
-  const wkStart = m => parseLabelStart(m.week_label, yr) || new Date(0);
+  const wkStart = m => meetingDateMap().get(m.id) || new Date(0);
   const meetings = [...state.meetings].sort((a, b) => wkStart(b) - wkStart(a) || (b.sort - a.sort)); // latest first
   if (!meetings.length) { root.append(el('p', { class: 'muted' }, 'No weeks yet — click “New week”.')); return; }
   const cards = el('div', { class: 'cards' });
   for (const mt of meetings) {
-    const st = parseLabelStart(mt.week_label, yr);
+    const st = meetingDateMap().get(mt.id);
     const col = st ? monthColor(st.getMonth()) : 'var(--muted)';
     const h = el('h3', {}, mt.week_label || '(untitled)');
     h.style.color = col;
