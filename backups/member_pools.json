@@ -55,11 +55,6 @@
   "note": null
  },
  {
-  "member_id": 7,
-  "pool": "ms",
-  "note": null
- },
- {
   "member_id": 9,
   "pool": "ms",
   "note": null
@@ -236,11 +231,6 @@
  },
  {
   "member_id": 33,
-  "pool": "female",
-  "note": null
- },
- {
-  "member_id": 34,
   "pool": "female",
   "note": null
  },

@@ -1,5 +1,941 @@
 [
  {
+  "id": 637,
+  "member_id": 4,
+  "pool": "elder",
+  "meeting_date": "2026-12-03",
+  "code": "CH",
+  "created_at": "2026-11-22T08:45:57.330016+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 645,
+  "member_id": 9,
+  "pool": "ms",
+  "meeting_date": "2026-12-03",
+  "code": "PP1",
+  "created_at": "2026-11-22T08:56:09.209108+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 653,
+  "member_id": 56,
+  "pool": "bible_reading",
+  "meeting_date": "2026-12-17",
+  "code": "BR",
+  "created_at": "2026-11-22T12:12:37.194397+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 664,
+  "member_id": 14,
+  "pool": "ms",
+  "meeting_date": "2026-12-10",
+  "code": "CBSR",
+  "created_at": "2026-11-22T13:02:37.624733+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 672,
+  "member_id": 12,
+  "pool": "female",
+  "meeting_date": "2026-12-10",
+  "code": "5A",
+  "created_at": "2026-11-22T13:07:54.467454+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 686,
+  "member_id": 21,
+  "pool": "female",
+  "meeting_date": "2026-12-17",
+  "code": "4E",
+  "created_at": "2026-11-22T13:13:22.181799+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 694,
+  "member_id": 2,
+  "pool": "elder",
+  "meeting_date": "2026-12-24",
+  "code": "KP1",
+  "created_at": "2026-11-22T13:17:26.070083+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 701,
+  "member_id": 35,
+  "pool": "female",
+  "meeting_date": "2026-12-24",
+  "code": "6E",
+  "created_at": "2026-11-22T13:22:51.613452+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 711,
+  "member_id": 9,
+  "pool": "ms",
+  "meeting_date": "2026-12-31",
+  "code": "OP",
+  "created_at": "2026-12-27T14:44:34.762877+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 712,
+  "member_id": 16,
+  "pool": "bible_reading",
+  "meeting_date": "2026-12-31",
+  "code": "BR",
+  "created_at": "2026-12-27T14:45:04.860762+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 719,
+  "member_id": 52,
+  "pool": "female",
+  "meeting_date": "2026-12-31",
+  "code": "6A",
+  "created_at": "2026-12-27T14:50:30.512484+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 725,
+  "member_id": 9,
+  "pool": "ms",
+  "meeting_date": "2027-01-07",
+  "code": "PP1",
+  "created_at": "2026-12-27T15:01:22.824298+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 733,
+  "member_id": 12,
+  "pool": "ms",
+  "meeting_date": "2027-01-07",
+  "code": "CBSR",
+  "created_at": "2026-12-27T15:03:27.898201+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 741,
+  "member_id": 1,
+  "pool": "elder",
+  "meeting_date": "2027-01-21",
+  "code": "CH",
+  "created_at": "2026-12-31T10:25:16.004295+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 754,
+  "member_id": 10,
+  "pool": "ms",
+  "meeting_date": "2027-01-14",
+  "code": "PP1",
+  "created_at": "2026-12-31T10:28:19.368925+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 768,
+  "member_id": 45,
+  "pool": "female",
+  "meeting_date": "2027-01-14",
+  "code": "6E",
+  "created_at": "2026-12-31T10:32:12.082376+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 774,
+  "member_id": 15,
+  "pool": "female",
+  "meeting_date": "2027-01-21",
+  "code": "5A",
+  "created_at": "2026-12-31T10:37:37.261438+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 776,
+  "member_id": 40,
+  "pool": "female",
+  "meeting_date": "2027-01-21",
+  "code": "4E",
+  "created_at": "2026-12-31T10:38:13.780634+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 782,
+  "member_id": 11,
+  "pool": "female",
+  "meeting_date": "2027-01-28",
+  "code": "5A",
+  "created_at": "2026-12-31T10:40:00.777588+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 638,
+  "member_id": 1,
+  "pool": "elder",
+  "meeting_date": "2026-12-03",
+  "code": "CBS",
+  "created_at": "2026-11-22T08:46:43.568084+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 639,
+  "member_id": 2,
+  "pool": "elder",
+  "meeting_date": "2026-12-03",
+  "code": "KP1",
+  "created_at": "2026-11-22T08:47:33.499592+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 646,
+  "member_id": 15,
+  "pool": "ms",
+  "meeting_date": "2026-12-03",
+  "code": "PP2",
+  "created_at": "2026-11-22T09:27:46.542489+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 658,
+  "member_id": 2,
+  "pool": "elder",
+  "meeting_date": "2026-12-10",
+  "code": "CBS",
+  "created_at": "2026-11-22T12:13:44.966806+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 665,
+  "member_id": 5,
+  "pool": "elder",
+  "meeting_date": "2026-12-10",
+  "code": "CLP",
+  "created_at": "2026-11-22T13:03:05.773951+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 674,
+  "member_id": 45,
+  "pool": "female",
+  "meeting_date": "2026-12-10",
+  "code": "6A",
+  "created_at": "2026-11-22T13:08:56.005441+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 687,
+  "member_id": 26,
+  "pool": "female",
+  "meeting_date": "2026-12-17",
+  "code": "4A",
+  "created_at": "2026-11-22T13:13:38.238234+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 695,
+  "member_id": 9,
+  "pool": "ms",
+  "meeting_date": "2026-12-24",
+  "code": "CBSR",
+  "created_at": "2026-11-22T13:17:45.133972+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 702,
+  "member_id": 48,
+  "pool": "female",
+  "meeting_date": "2026-12-24",
+  "code": "6A",
+  "created_at": "2026-11-22T13:23:43.7066+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 713,
+  "member_id": 1,
+  "pool": "elder",
+  "meeting_date": "2026-12-31",
+  "code": "CBS",
+  "created_at": "2026-12-27T14:45:38.993504+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 720,
+  "member_id": 51,
+  "pool": "female",
+  "meeting_date": "2026-12-31",
+  "code": "5E",
+  "created_at": "2026-12-27T14:50:38.927528+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 726,
+  "member_id": 11,
+  "pool": "ms",
+  "meeting_date": "2027-01-07",
+  "code": "ENB",
+  "created_at": "2026-12-27T15:01:29.416885+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 734,
+  "member_id": 6,
+  "pool": "elder",
+  "meeting_date": "2027-01-07",
+  "code": "CLP",
+  "created_at": "2026-12-27T15:05:20.140128+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 735,
+  "member_id": 3,
+  "pool": "female",
+  "meeting_date": "2027-01-07",
+  "code": "6E",
+  "created_at": "2026-12-27T15:05:30.318767+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 743,
+  "member_id": 18,
+  "pool": "bible_reading",
+  "meeting_date": "2027-01-14",
+  "code": "BR",
+  "created_at": "2026-12-31T10:25:49.041967+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 755,
+  "member_id": 11,
+  "pool": "ms",
+  "meeting_date": "2027-01-21",
+  "code": "PP1",
+  "created_at": "2026-12-31T10:28:21.340206+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 756,
+  "member_id": 4,
+  "pool": "elder",
+  "meeting_date": "2027-01-28",
+  "code": "PP1",
+  "created_at": "2026-12-31T10:28:28.438199+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 757,
+  "member_id": 9,
+  "pool": "ms",
+  "meeting_date": "2027-01-14",
+  "code": "ENB",
+  "created_at": "2026-12-31T10:28:39.172893+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 758,
+  "member_id": 8,
+  "pool": "ms",
+  "meeting_date": "2027-01-21",
+  "code": "ENB",
+  "created_at": "2026-12-31T10:28:42.047734+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 763,
+  "member_id": 15,
+  "pool": "ms",
+  "meeting_date": "2027-01-28",
+  "code": "CBSR",
+  "created_at": "2026-12-31T10:29:28.226387+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 769,
+  "member_id": 42,
+  "pool": "female",
+  "meeting_date": "2027-01-14",
+  "code": "6A",
+  "created_at": "2026-12-31T10:32:21.168446+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 775,
+  "member_id": 39,
+  "pool": "female",
+  "meeting_date": "2027-01-21",
+  "code": "5E",
+  "created_at": "2026-12-31T10:37:47.949525+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 783,
+  "member_id": 26,
+  "pool": "female",
+  "meeting_date": "2027-01-28",
+  "code": "5E",
+  "created_at": "2026-12-31T10:40:06.139037+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 640,
+  "member_id": 17,
+  "pool": "bible_reading",
+  "meeting_date": "2026-12-03",
+  "code": "BR",
+  "created_at": "2026-11-22T08:48:01.159569+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 647,
+  "member_id": 11,
+  "pool": "ms",
+  "meeting_date": "2026-12-03",
+  "code": "CBSR",
+  "created_at": "2026-11-22T09:27:57.464042+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 656,
+  "member_id": 1,
+  "pool": "elder",
+  "meeting_date": "2026-12-10",
+  "code": "PP1",
+  "created_at": "2026-11-22T12:13:23.461579+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 659,
+  "member_id": 9,
+  "pool": "ms",
+  "meeting_date": "2026-12-10",
+  "code": "OP",
+  "created_at": "2026-11-22T12:13:53.897177+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 666,
+  "member_id": 20,
+  "pool": "female",
+  "meeting_date": "2026-12-10",
+  "code": "4E",
+  "created_at": "2026-11-22T13:04:39.062752+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 675,
+  "member_id": 9,
+  "pool": "ms",
+  "meeting_date": "2026-12-17",
+  "code": "ENB",
+  "created_at": "2026-11-22T13:09:44.187035+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 682,
+  "member_id": 4,
+  "pool": "elder",
+  "meeting_date": "2026-12-17",
+  "code": "CBS",
+  "created_at": "2026-11-22T13:11:12.514773+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 696,
+  "member_id": 29,
+  "pool": "female",
+  "meeting_date": "2026-12-24",
+  "code": "4A",
+  "created_at": "2026-11-22T13:19:45.187618+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 703,
+  "member_id": 2,
+  "pool": "elder",
+  "meeting_date": "2026-12-31",
+  "code": "CH",
+  "created_at": "2026-12-27T14:42:46.019739+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 715,
+  "member_id": 4,
+  "pool": "elder",
+  "meeting_date": "2026-12-31",
+  "code": "KP1",
+  "created_at": "2026-12-27T14:46:23.611894+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 721,
+  "member_id": 25,
+  "pool": "female",
+  "meeting_date": "2026-12-31",
+  "code": "6E",
+  "created_at": "2026-12-27T14:51:27.691712+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 727,
+  "member_id": 10,
+  "pool": "ms",
+  "meeting_date": "2027-01-07",
+  "code": "OP",
+  "created_at": "2026-12-27T15:01:32.665524+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 736,
+  "member_id": 37,
+  "pool": "female",
+  "meeting_date": "2027-01-07",
+  "code": "4E",
+  "created_at": "2026-12-27T15:05:57.507562+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 744,
+  "member_id": 56,
+  "pool": "bible_reading",
+  "meeting_date": "2027-01-21",
+  "code": "BR",
+  "created_at": "2026-12-31T10:25:52.126513+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 745,
+  "member_id": 19,
+  "pool": "bible_reading",
+  "meeting_date": "2027-01-28",
+  "code": "BR",
+  "created_at": "2026-12-31T10:25:58.929917+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 759,
+  "member_id": 10,
+  "pool": "ms",
+  "meeting_date": "2027-01-28",
+  "code": "ENB",
+  "created_at": "2026-12-31T10:28:48.359302+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 760,
+  "member_id": 13,
+  "pool": "ms",
+  "meeting_date": "2027-01-14",
+  "code": "CBSR",
+  "created_at": "2026-12-31T10:29:14.757656+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 761,
+  "member_id": 11,
+  "pool": "ms",
+  "meeting_date": "2027-01-14",
+  "code": "OP",
+  "created_at": "2026-12-31T10:29:21.416879+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 762,
+  "member_id": 14,
+  "pool": "ms",
+  "meeting_date": "2027-01-21",
+  "code": "CBSR",
+  "created_at": "2026-12-31T10:29:25.401754+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 777,
+  "member_id": 54,
+  "pool": "female",
+  "meeting_date": "2027-01-21",
+  "code": "4A",
+  "created_at": "2026-12-31T10:38:18.725254+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 784,
+  "member_id": 41,
+  "pool": "female",
+  "meeting_date": "2027-01-28",
+  "code": "6E",
+  "created_at": "2026-12-31T10:40:52.651445+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 786,
+  "member_id": 32,
+  "pool": "female",
+  "meeting_date": "2027-01-28",
+  "code": "6A",
+  "created_at": "2026-12-31T10:41:36.664601+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 641,
+  "member_id": 10,
+  "pool": "ms",
+  "meeting_date": "2026-12-03",
+  "code": "ENB",
+  "created_at": "2026-11-22T08:51:03.901882+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 648,
+  "member_id": 5,
+  "pool": "elder",
+  "meeting_date": "2026-12-03",
+  "code": "OP",
+  "created_at": "2026-11-22T09:28:22.105135+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 657,
+  "member_id": 4,
+  "pool": "elder",
+  "meeting_date": "2026-12-10",
+  "code": "KP1",
+  "created_at": "2026-11-22T12:13:33.138447+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 667,
+  "member_id": 23,
+  "pool": "female",
+  "meeting_date": "2026-12-10",
+  "code": "4A",
+  "created_at": "2026-11-22T13:04:49.504044+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 676,
+  "member_id": 8,
+  "pool": "ms",
+  "meeting_date": "2026-12-24",
+  "code": "ENB",
+  "created_at": "2026-11-22T13:09:50.416386+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 684,
+  "member_id": 6,
+  "pool": "elder",
+  "meeting_date": "2026-12-17",
+  "code": "CLP",
+  "created_at": "2026-11-22T13:11:26.514425+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 690,
+  "member_id": 39,
+  "pool": "female",
+  "meeting_date": "2026-12-17",
+  "code": "5A",
+  "created_at": "2026-11-22T13:15:50.621455+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 697,
+  "member_id": 38,
+  "pool": "female",
+  "meeting_date": "2026-12-24",
+  "code": "4E",
+  "created_at": "2026-11-22T13:20:13.746764+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 716,
+  "member_id": 15,
+  "pool": "ms",
+  "meeting_date": "2026-12-31",
+  "code": "CBSR",
+  "created_at": "2026-12-27T14:46:36.636168+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 722,
+  "member_id": 28,
+  "pool": "female",
+  "meeting_date": "2026-12-31",
+  "code": "5A",
+  "created_at": "2026-12-27T14:52:00.287656+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 728,
+  "member_id": 17,
+  "pool": "bible_reading",
+  "meeting_date": "2027-01-07",
+  "code": "BR",
+  "created_at": "2026-12-27T15:01:42.213745+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 737,
+  "member_id": 49,
+  "pool": "female",
+  "meeting_date": "2027-01-07",
+  "code": "4A",
+  "created_at": "2026-12-27T15:06:13.732638+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 738,
+  "member_id": 43,
+  "pool": "female",
+  "meeting_date": "2027-01-07",
+  "code": "5E",
+  "created_at": "2026-12-27T15:06:23.798322+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 746,
+  "member_id": 2,
+  "pool": "elder",
+  "meeting_date": "2027-01-14",
+  "code": "KP1",
+  "created_at": "2026-12-31T10:26:18.137025+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 749,
+  "member_id": 4,
+  "pool": "elder",
+  "meeting_date": "2027-01-14",
+  "code": "CBS",
+  "created_at": "2026-12-31T10:26:44.768882+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 747,
+  "member_id": 3,
+  "pool": "elder",
+  "meeting_date": "2027-01-21",
+  "code": "CBS",
+  "created_at": "2026-12-31T10:26:24.831659+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 764,
+  "member_id": 57,
+  "pool": "female",
+  "meeting_date": "2027-01-14",
+  "code": "5A",
+  "created_at": "2026-12-31T10:30:35.685691+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 766,
+  "member_id": 27,
+  "pool": "female",
+  "meeting_date": "2027-01-14",
+  "code": "4A",
+  "created_at": "2026-12-31T10:31:23.704334+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 771,
+  "member_id": 1,
+  "pool": "elder",
+  "meeting_date": "2027-01-14",
+  "code": "CLP",
+  "created_at": "2026-12-31T10:34:26.571192+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 778,
+  "member_id": 2,
+  "pool": "elder",
+  "meeting_date": "2027-01-21",
+  "code": "OP",
+  "created_at": "2026-12-31T10:38:38.270547+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 779,
+  "member_id": 6,
+  "pool": "elder",
+  "meeting_date": "2027-01-21",
+  "code": "CLP",
+  "created_at": "2026-12-31T10:38:40.330622+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 785,
+  "member_id": 47,
+  "pool": "female",
+  "meeting_date": "2027-01-28",
+  "code": "7E",
+  "created_at": "2026-12-31T10:41:19.043351+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 642,
+  "member_id": 50,
+  "pool": "female",
+  "meeting_date": "2026-12-03",
+  "code": "4A",
+  "created_at": "2026-11-22T08:52:16.978938+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 649,
+  "member_id": 3,
+  "pool": "elder",
+  "meeting_date": "2026-12-10",
+  "code": "CH",
+  "created_at": "2026-11-22T12:10:17.054008+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 650,
+  "member_id": 1,
+  "pool": "elder",
+  "meeting_date": "2026-12-17",
+  "code": "CH",
+  "created_at": "2026-11-22T12:10:19.773731+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 660,
+  "member_id": 11,
+  "pool": "ms",
+  "meeting_date": "2026-12-10",
+  "code": "ENB",
+  "created_at": "2026-11-22T12:14:01.823669+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 678,
+  "member_id": 10,
+  "pool": "ms",
+  "meeting_date": "2026-12-24",
+  "code": "OP",
+  "created_at": "2026-11-22T13:10:03.778553+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 691,
+  "member_id": 46,
+  "pool": "female",
+  "meeting_date": "2026-12-17",
+  "code": "5E",
+  "created_at": "2026-11-22T13:15:52.76941+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 698,
+  "member_id": 44,
+  "pool": "female",
+  "meeting_date": "2026-12-24",
+  "code": "5A",
+  "created_at": "2026-11-22T13:21:05.677695+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 700,
+  "member_id": 31,
+  "pool": "female",
+  "meeting_date": "2026-12-24",
+  "code": "5E",
+  "created_at": "2026-11-22T13:21:59.040904+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 709,
+  "member_id": 5,
+  "pool": "elder",
+  "meeting_date": "2026-12-31",
+  "code": "CLP",
+  "created_at": "2026-12-27T14:43:20.815656+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 717,
+  "member_id": 30,
+  "pool": "female",
+  "meeting_date": "2026-12-31",
+  "code": "4E",
+  "created_at": "2026-12-27T14:48:21.386966+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 723,
+  "member_id": 10,
+  "pool": "ms",
+  "meeting_date": "2026-12-31",
+  "code": "ENB",
+  "created_at": "2026-12-27T14:52:36.016599+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 729,
+  "member_id": 1,
+  "pool": "elder",
+  "meeting_date": "2027-01-07",
+  "code": "KP1",
+  "created_at": "2026-12-27T15:02:08.571552+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 730,
+  "member_id": 2,
+  "pool": "elder",
+  "meeting_date": "2027-01-07",
+  "code": "CBS",
+  "created_at": "2026-12-27T15:02:16.106239+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 739,
+  "member_id": 55,
+  "pool": "female",
+  "meeting_date": "2027-01-07",
+  "code": "5A",
+  "created_at": "2026-12-27T15:07:49.842171+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 751,
+  "member_id": 4,
+  "pool": "elder",
+  "meeting_date": "2027-01-21",
+  "code": "KP1",
+  "created_at": "2026-12-31T10:27:31.86435+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 765,
+  "member_id": 24,
+  "pool": "female",
+  "meeting_date": "2027-01-14",
+  "code": "5E",
+  "created_at": "2026-12-31T10:30:59.388588+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 780,
+  "member_id": 5,
+  "pool": "elder",
+  "meeting_date": "2027-01-28",
+  "code": "CLP",
+  "created_at": "2026-12-31T10:39:20.380066+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 788,
+  "member_id": 46,
+  "pool": "female",
+  "meeting_date": "2027-01-28",
+  "code": "7A",
+  "created_at": "2026-12-31T10:43:49.905317+00:00",
+  "congregation_id": 1
+ },
+ {
   "id": 476,
   "member_id": 45,
   "pool": "female",
@@ -36,6 +972,15 @@
   "congregation_id": 1
  },
  {
+  "id": 643,
+  "member_id": 3,
+  "pool": "female",
+  "meeting_date": "2026-12-03",
+  "code": "4E",
+  "created_at": "2026-11-22T08:52:26.620839+00:00",
+  "congregation_id": 1
+ },
+ {
   "id": 602,
   "member_id": 55,
   "pool": "female",
@@ -45,12 +990,165 @@
   "congregation_id": 1
  },
  {
+  "id": 651,
+  "member_id": 1,
+  "pool": "elder",
+  "meeting_date": "2026-12-24",
+  "code": "CH",
+  "created_at": "2026-11-22T12:10:27.887751+00:00",
+  "congregation_id": 1
+ },
+ {
   "id": 604,
   "member_id": 13,
   "pool": "ms",
   "meeting_date": "2026-11-19",
   "code": "CBSR",
   "created_at": "2026-10-20T12:05:21.831881+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 661,
+  "member_id": 10,
+  "pool": "ms",
+  "meeting_date": "2026-12-17",
+  "code": "PP1",
+  "created_at": "2026-11-22T12:14:45.826782+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 662,
+  "member_id": 11,
+  "pool": "ms",
+  "meeting_date": "2026-12-24",
+  "code": "PP1",
+  "created_at": "2026-11-22T12:15:01.103446+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 669,
+  "member_id": 32,
+  "pool": "female",
+  "meeting_date": "2026-12-10",
+  "code": "6E",
+  "created_at": "2026-11-22T13:06:42.471705+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 679,
+  "member_id": 3,
+  "pool": "elder",
+  "meeting_date": "2026-12-17",
+  "code": "KP1",
+  "created_at": "2026-11-22T13:10:56.655869+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 685,
+  "member_id": 13,
+  "pool": "ms",
+  "meeting_date": "2026-12-17",
+  "code": "CBSR",
+  "created_at": "2026-11-22T13:11:47.512448+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 692,
+  "member_id": 11,
+  "pool": "female",
+  "meeting_date": "2026-12-17",
+  "code": "6E",
+  "created_at": "2026-11-22T13:16:06.94061+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 710,
+  "member_id": 3,
+  "pool": "elder",
+  "meeting_date": "2026-12-31",
+  "code": "PP1",
+  "created_at": "2026-12-27T14:43:53.814505+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 718,
+  "member_id": 14,
+  "pool": "female",
+  "meeting_date": "2026-12-31",
+  "code": "4A",
+  "created_at": "2026-12-27T14:49:09.667868+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 724,
+  "member_id": 4,
+  "pool": "elder",
+  "meeting_date": "2027-01-07",
+  "code": "CH",
+  "created_at": "2026-12-27T14:55:55.578752+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 740,
+  "member_id": 3,
+  "pool": "elder",
+  "meeting_date": "2027-01-14",
+  "code": "CH",
+  "created_at": "2026-12-31T10:25:11.200976+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 742,
+  "member_id": 1,
+  "pool": "elder",
+  "meeting_date": "2027-01-28",
+  "code": "CH",
+  "created_at": "2026-12-31T10:25:18.234667+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 752,
+  "member_id": 3,
+  "pool": "elder",
+  "meeting_date": "2027-01-28",
+  "code": "KP1",
+  "created_at": "2026-12-31T10:27:36.049691+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 753,
+  "member_id": 2,
+  "pool": "elder",
+  "meeting_date": "2027-01-28",
+  "code": "CBS",
+  "created_at": "2026-12-31T10:27:42.376775+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 767,
+  "member_id": 53,
+  "pool": "female",
+  "meeting_date": "2027-01-14",
+  "code": "4E",
+  "created_at": "2026-12-31T10:31:41.486946+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 773,
+  "member_id": 12,
+  "pool": "ms",
+  "meeting_date": "2027-01-21",
+  "code": "PP2",
+  "created_at": "2026-12-31T10:37:20.749346+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 781,
+  "member_id": 9,
+  "pool": "ms",
+  "meeting_date": "2027-01-28",
+  "code": "OP",
+  "created_at": "2026-12-31T10:39:29.146898+00:00",
   "congregation_id": 1
  },
  {
@@ -5514,6 +6612,60 @@
   "meeting_date": "2026-12-03",
   "code": "5A",
   "created_at": "2026-10-21T00:23:26.724923+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 644,
+  "member_id": 6,
+  "pool": "elder",
+  "meeting_date": "2026-12-03",
+  "code": "CLP",
+  "created_at": "2026-11-22T08:53:34.675545+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 652,
+  "member_id": 18,
+  "pool": "bible_reading",
+  "meeting_date": "2026-12-10",
+  "code": "BR",
+  "created_at": "2026-11-22T12:12:24.8705+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 654,
+  "member_id": 19,
+  "pool": "bible_reading",
+  "meeting_date": "2026-12-24",
+  "code": "BR",
+  "created_at": "2026-11-22T12:12:40.395909+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 671,
+  "member_id": 10,
+  "pool": "female",
+  "meeting_date": "2026-12-10",
+  "code": "5E",
+  "created_at": "2026-11-22T13:07:49.963953+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 683,
+  "member_id": 2,
+  "pool": "elder",
+  "meeting_date": "2026-12-17",
+  "code": "OP",
+  "created_at": "2026-11-22T13:11:24.05295+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 693,
+  "member_id": 3,
+  "pool": "elder",
+  "meeting_date": "2026-12-24",
+  "code": "CBS",
+  "created_at": "2026-11-22T13:17:22.160857+00:00",
   "congregation_id": 1
  }
 ]

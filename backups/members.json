@@ -54,15 +54,6 @@
   "congregation_id": 1
  },
  {
-  "id": 7,
-  "name": "Gerarld Agbon",
-  "active": true,
-  "sort": 6,
-  "created_at": "2026-10-20T06:38:20.85304+00:00",
-  "updated_at": "2026-10-26T01:21:42.023674+00:00",
-  "congregation_id": 1
- },
- {
   "id": 9,
   "name": "Ronald Satulombon",
   "active": true,
@@ -288,15 +279,6 @@
   "congregation_id": 1
  },
  {
-  "id": 34,
-  "name": "Harcy Joy Dela Cruz",
-  "active": true,
-  "sort": 33,
-  "created_at": "2026-10-20T06:38:20.85304+00:00",
-  "updated_at": "2026-10-26T01:21:42.023674+00:00",
-  "congregation_id": 1
- },
- {
   "id": 35,
   "name": "Hariet Joy Anora",
   "active": true,
@@ -393,6 +375,24 @@
   "sort": 44,
   "created_at": "2026-10-20T06:38:20.85304+00:00",
   "updated_at": "2026-10-26T01:21:42.023674+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 7,
+  "name": "Gerarld Agbon",
+  "active": false,
+  "sort": 6,
+  "created_at": "2026-10-20T06:38:20.85304+00:00",
+  "updated_at": "2026-11-22T08:55:45.010582+00:00",
+  "congregation_id": 1
+ },
+ {
+  "id": 34,
+  "name": "Harcy Joy Dela Cruz",
+  "active": false,
+  "sort": 33,
+  "created_at": "2026-10-20T06:38:20.85304+00:00",
+  "updated_at": "2026-11-22T13:05:41.480239+00:00",
   "congregation_id": 1
  },
  {

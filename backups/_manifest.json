@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-19T11:41:13.675Z",
+  "generated_at": "2026-12-31T10:57:22.953Z",
   "source": "https://jxjkphmxykeucpxmncla.supabase.co",
   "schema": "midweek",
   "tables": {
     "part_codes": 45,
     "members": 57,
-    "member_pools": 73,
-    "assignments": 613,
-    "meetings": 18,
-    "meeting_parts": 206
+    "member_pools": 71,
+    "assignments": 741,
+    "meetings": 27,
+    "meeting_parts": 317
   }
 }
